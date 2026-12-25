@@ -516,17 +516,17 @@ function showPayment(method) {
 
         mpesa: {
             name: "M-Pesa",
-            number: "0796798605"
+            number: "+255 796 798 605"
         },
 
         airtel: {
             name: "Airtel Money",
-            number: "0692868506"
+            number: "+255 692 868 506"
         },
 
         tigo: {
             name: "Mixx by Yas",
-            number: "0673684901"
+            number: "+255 673 684 901"
         }
 
     };
